@@ -1,4 +1,4 @@
-EbookLab — Tienda Online de Ebooks Digitales
+# EbookLab — Tienda Online de Ebooks Digitales
 
 EbookLab es una aplicación web de e-commerce responsiva e interactiva desarrollada como Proyecto Final. Está pensada para explorar un catálogo de ebooks digitales, gestionar un carrito de compras persistente y enviar consultas de contacto.
 
