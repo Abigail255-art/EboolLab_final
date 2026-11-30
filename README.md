@@ -28,15 +28,4 @@ Carrito persistente con localStorage: Agregar ebooks, modificar cantidades (+ y 
 
 SEO y accesibilidad: Metaetiquetas SEO y Open Graph en el <head>, atributos alt en las imágenes de los lectores, etiquetas ARIA y navegación por teclado.
 
-Estructura de archivos
 
-EbookLab/
-├── index.html
-├── styles.css
-├── script.js
-├── README.md
-└── img/
-    ├── usuario1.jpg
-    ├── usuario2.jpg
-    ├── usuario3.jpg
-    └── usuario4.jpg
