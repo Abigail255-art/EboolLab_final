@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EbookLab - Tienda online minimalista de ebooks digitales sobre nutrición, hábitos, finanzas personales, técnicas de estudio, trabajo freelance e inteligencia artificial.">
+    <meta name="keywords" content="EbookLab, ebooks digitales, manual antidieta, freelance, hábitos, finanzas personales, estudiar mejor, herramientas digitales, inteligencia artificial">
+    <meta name="author" content="EbookLab">
+    <meta property="og:title" content="EbookLab | Ebooks digitales">
+    <meta property="og:description" content="Guías prácticas en formato digital pensadas para leer con calma y aplicar cada día.">
+    <meta property="og:type" content="website">
+
+    <title>EbookLab | Ebooks digitales</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+    <header class="header">
+        <div class="contenedor header-inner">
+            <a href="#inicio" class="marca">EbookLab</a>
+
+            <nav aria-label="Navegación principal">
+                <ul class="nav-lista">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Ebooks</a></li>
+                    <li><a href="#resenas">Reseñas</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <button
+                type="button"
+                class="btn-carrito"
+                data-bs-toggle="modal"
+                data-bs-target="#modalCarrito"
+                aria-label="Abrir carrito de compras"
+            >
+                Carrito <span class="badge-contador" id="contador-carrito">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main id="contenido-principal">
+        <section id="inicio" class="hero">
+            <div class="contenedor hero-centro">
+                <span class="pill">Edición Digital</span>
+                <h2>Ideas claras para aprender sin ruido.</h2>
+                <p>
+                    Ebooks directos y prácticos sobre bienestar, hábitos, finanzas personales,
+                    técnicas de estudio, trabajo freelance e inteligencia artificial.
+                </p>
+                <div class="hero-acciones">
+                    <a href="#productos" class="btn-principal">Explorar catálogo</a>
+                    <a href="#contacto" class="btn-suave">Escribir consulta</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos" class="seccion seccion-blanca" aria-labelledby="titulo-productos">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <span class="pill">Catálogo</span>
+                    <h2 id="titulo-productos">Ebooks disponibles</h2>
+                    <p id="estado-api" class="estado-api" role="status" aria-live="polite"></p>
+                </div>
+
+                <div id="contenedor-productos" class="grid-productos">
+                    <!-- Tarjetas generadas desde script.js -->
+                </div>
+            </div>
+        </section>
+
+        <section id="resenas" class="seccion seccion-arena" aria-labelledby="titulo-resenas">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <span class="pill">Lectores</span>
+                    <h2 id="titulo-resenas">Lo que dicen quienes leen</h2>
+                </div>
+
+                <div class="grid-resenas">
+                    <article class="tarjeta-resena">
+                        <div class="resena-cuerpo">
+                            <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+                            <p class="cita">"Lectura limpia, sin vueltas y muy fácil de aplicar en la rutina diaria."</p>
+                            <div class="autor-resena">
+                                <span>Laura</span>
+                            </div>
+                        </div>
+                        <div class="resena-foto-bajo">
+                            <img src="img/usuario1.jpg" alt="Foto de Laura">
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-resena">
+                        <div class="resena-cuerpo">
+                            <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+                            <p class="cita">"Me encantó lo ordenados que están los temas y lo rápido que carga todo."</p>
+                            <div class="autor-resena">
+                                <span>Martín</span>
+                            </div>
+                        </div>
+                        <div class="resena-foto-bajo">
+                            <img src="img/usuario2.jpg" alt="Foto de Martín">
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-resena">
+                        <div class="resena-cuerpo">
+                            <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+                            <p class="cita">"Las guías prácticas y plantillas hacen que sea mucho más simple sostener hábitos."</p>
+                            <div class="autor-resena">
+                                <span>Sofía</span>
+                            </div>
+                        </div>
+                        <div class="resena-foto-bajo">
+                            <img src="img/usuario3.jpg" alt="Foto de Sofía">
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-resena">
+                        <div class="resena-cuerpo">
+                            <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+                            <p class="cita">"El carrito guarda lo que elijo y el diseño es súper cómodo en el celular."</p>
+                            <div class="autor-resena">
+                                <span>Lucas</span>
+                            </div>
+                        </div>
+                        <div class="resena-foto-bajo">
+                            <img src="img/usuario4.jpg" alt="Foto de Lucas">
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="seccion seccion-blanca" aria-labelledby="titulo-contacto">
+            <div class="contenedor contacto-layout">
+                <div class="contacto-intro">
+                    <span class="pill">Contacto</span>
+                    <h2 id="titulo-contacto">¿Tenés alguna duda?</h2>
+                    <p>
+                        Consultanos sobre los ebooks, formatos o cualquier detalle. Respondemos rápido y sin vueltas.
+                    </p>
+                </div>
+
+                <form
+                    id="formulario-contacto"
+                    action="https://formspree.io/f/mrpbkjlg"
+                    method="POST"
+                    class="form-minimal"
+                    novalidate
+                >
+                    <div class="campo">
+                        <label for="nombre">Nombre</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Tu nombre"
+                            required
+                            autocomplete="name"
+                        >
+                        <small class="error-campo" id="error-nombre"></small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">Correo electrónico</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="tu@correo.com"
+                            required
+                            autocomplete="email"
+                        >
+                        <small class="error-campo" id="error-email"></small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea
+                            id="mensaje"
+                            name="mensaje"
+                            rows="4"
+                            placeholder="Escribí tu mensaje..."
+                            required
+                        ></textarea>
+                        <small class="error-campo" id="error-mensaje"></small>
+                    </div>
+
+                    <button type="submit" class="btn-principal w-100">Enviar mensaje</button>
+                    <div id="mensaje-formulario" class="mensaje-formulario" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal fade" id="modalCarrito" tabindex="-1" aria-labelledby="tituloModalCarrito" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content border-0 rounded-4">
+                <div class="modal-header border-bottom">
+                    <h2 class="modal-title fs-5 fw-semibold" id="tituloModalCarrito">Tu carrito</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div id="lista-carrito"></div>
+                    <div id="mensaje-compra" class="mt-3" role="status" aria-live="polite"></div>
+                </div>
+
+                <div class="modal-footer border-top d-flex justify-content-between align-items-center flex-wrap gap-2">
+                    <p class="fs-5 fw-semibold m-0">
+                        Total: $<span id="total-carrito">0.00</span>
+                    </p>
+                    <div class="d-flex gap-2">
+                        <button type="button" id="btn-vaciar-carrito" class="btn btn-outline-secondary btn-sm">
+                            Vaciar
+                        </button>
+                        <button type="button" id="btn-finalizar-compra" class="btn btn-dark btn-sm px-3 py-2">
+                            Simular compra
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="contenedor footer-inner">
+            <p class="m-0">&copy; 2026 EbookLab · Proyecto Final E-commerce</p>
+            <ul class="footer-nav">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Ebooks</a></li>
+                <li><a href="#resenas">Reseñas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
